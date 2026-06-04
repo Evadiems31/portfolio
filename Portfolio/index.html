@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Mon<span>Portfolio</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#skills">Compétences</a></li>
+            <li><a href="#projects">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h1>Bonjour, je suis <span class="highlight">Développeur Logiciel</span></h1>
+            <p>Passionné par le développement web, le design d'applications et les nouvelles technologies.</p>
+            <a href="#projects" class="btn">Voir mes projets</a>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <h2>À Propos de Moi</h2>
+        <div class="about-container">
+            <div class="about-text">
+                <p>Je suis étudiant en informatique, spécialisé en ingénierie logicielle. J'aime concevoir des solutions innovantes, clean et performantes, du backend à l'interface utilisateur.</p>
+                <p>Toujours curieux, je m'intéresse de près à l'architecture des systèmes, à la gestion des données et à l'automatisation.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <h2>Mes Compétences</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i class="fab fa-code"></i>
+                <h3>Frontend</h3>
+                <p>HTML5, CSS3, JavaScript</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-database"></i>
+                <h3>Backend & Data</h3>
+                <p>PHP (PDO), MySQL, Java</p>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-network-wired"></i>
+                <h3>Outils & Réseaux</h3>
+                <p>Git, XAMPP, Cisco Packet Tracer</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <h2>Mes Projets</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>Gestionnaire d'Étudiants</h3>
+                    <p>Application web en PHP/MySQL permettant l'inscription des étudiants et la génération de bulletins de notes au format PDF.</p>
+                    <div class="tags">
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                        <span>FPDF</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>Application Parc Auto</h3>
+                    <p>Système de gestion et de suivi de maintenance de véhicules développé en Java, utilisant les Collections et les Streams.</p>
+                    <div class="tags">
+                        <span>Java</span>
+                        <span>OOP</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>SmartScholar</h3>
+                    <p>Plateforme collaborative universitaire pour la gestion et l'optimisation des projets académiques en équipe.</p>
+                    <div class="tags">
+                        <span>Web Dev</span>
+                        <span>Gestion de projet</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>Me Contacter</h2>
+        <form id="contact-form" class="contact-form">
+            <input type="text" placeholder="Votre Nom" required>
+            <input type="email" placeholder="Votre Email" required>
+            <textarea placeholder="Votre Message" rows="5" required></textarea>
+            <button type="submit" class="btn">Envoyer</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 | Conçu avec <i class="fas fa-heart" style="color: #ff4757;"></i> par moi-même.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
